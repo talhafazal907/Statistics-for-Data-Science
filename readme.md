@@ -63,7 +63,7 @@ pip install -r requirements.txt
 ### Installation
 1.  **Clone the Repository:**
     ```bash
-    git clone https://github.com/your-username/Stats_with_python.git
+    git clone https://github.com/talhafazal907/Statistics-for-Data-Science.git
     ```
 2.  **Navigate to the folder:**
     ```bash
